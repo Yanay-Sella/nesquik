@@ -1,10 +1,10 @@
 import { useEffect } from "react";
 
 export const Warmup = () => {
-  const apiUrl = import.meta.env.VITE_API_URL;
+  const apiBaseUrl = import.meta.env.VITE_API_URL;
 
   const fetchData = async () => {
-    const response = await fetch(`${apiUrl}/warmup`); // get request
+    const response = await fetch(`${apiBaseUrl}/warmup`); // get request
     const data = await response.json();
     console.log(data);
   };
